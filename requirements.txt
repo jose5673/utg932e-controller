@@ -1,0 +1,23 @@
+# UTG932E Controller - Raspberry Pi Requirements
+# =============================================
+
+# PyVISA y dependencias para comunicación SCPI
+pyvisa>=1.14.1
+pyvisa-py>=0.7.1
+
+# Comunicación USB/Serial
+pyserial>=3.5
+pyusb>=1.2.1
+
+# Control LCD I2C
+smbus2>=0.4.2
+
+# Control GPIO Raspberry Pi
+RPi.GPIO>=0.7.1
+
+# Utilidades del sistema
+psutil>=5.9.0
+zeroconf>=0.131.0
+
+# Threading y timing (incluidos en Python estándar)
+# threading, time, datetime - ya incluidos
